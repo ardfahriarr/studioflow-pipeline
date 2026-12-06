@@ -2,7 +2,7 @@
 
 **Active time spent:** 12 hours
 
-**Recorded end-to-end demo:** 
+**Recorded end-to-end demo:** https://drive.google.com/drive/folders/1RD7SJsTUUhdZ1aPoQV2BGKoI4T79eK_w?usp=sharing
 
 **Technical response video (five questions):**
 
@@ -223,15 +223,11 @@ A fourth capacity logic version can be added by extending the explicit `logic_ve
 
 ### End-to-end pipeline demo
 
-[Add the demo link or delivery method.]
-
-The recording should show the supplied datasets, the Airflow DAGs and completed task runs, the revenue mart and current reconciliation result, at least one DQ finding, a second run, and the capacity mart's owner/unit/logic-version fields. The assessment brief allows a demo of up to 10 minutes and requires spoken English using the candidate's own voice.
+link: https://drive.google.com/drive/folders/1RD7SJsTUUhdZ1aPoQV2BGKoI4T79eK_w?usp=sharing
 
 ### Technical response video
 
-[Add one video link and timestamps / chapters.]
-
-The separate technical response video must answer all five scenario questions in English, with 1–3 minutes per question (5–15 minutes total). Include timestamps or chapters for Q1–Q5 in the video description or submission.
+link: -
 
 ## 8. Unfinished work and next steps
 
